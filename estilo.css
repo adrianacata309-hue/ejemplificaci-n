@@ -1,0 +1,177 @@
+/* Estilos generales de la página */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eff2f3;
+    color: #292952;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Encabezado principal */
+
+.encabezado {
+    background-color: #12345a;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 20px;
+    border: 3px solid #2874a6;
+    border-radius: 12px;
+}
+
+/* Menú de navegación */
+
+.menu {
+    background-color: #d6eaf8;
+    padding: 15px;
+    margin-bottom: 25px;
+    border: 2px solid #85c1e9;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.menu a {
+    color: #12345a;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Secciones principales */
+
+.seccion {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 2px solid #d6eaf8;
+    border-radius: 12px;
+}
+
+.seccion h2 {
+    color: #154360;
+    border-bottom: 2px solid #85c1e9;
+    padding-bottom: 10px;
+}
+
+/* Artículos de consejos */
+
+.consejo {
+    background-color: #f2f8fc;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #2874a6;
+    border-radius: 8px;
+}
+
+/* Información importante */
+
+.informacion {
+    background-color: #d4e6f1;
+    color: #12345a;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 2px solid #85c1e9;
+    border-radius: 12px;
+}
+
+/* Imágenes */
+
+figure {
+    background-color: #ffffff;
+    padding: 15px;
+    margin: 25px auto;
+    border: 2px solid #d6eaf8;
+    border-radius: 12px;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 10px;
+}
+
+figcaption {
+    color: #566573;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Citas */
+
+blockquote {
+    background-color: rgba(214, 234, 248, 0.7);
+    color: #154360;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 5px solid #2874a6;
+    font-style: italic;
+}
+
+/* Formulario */
+form {
+    background-color: #ffffff;
+    padding: 25px;
+    margin: 25px 0;
+    border: 2px solid #d6eaf8;
+    border-radius: 12px;
+}
+
+fieldset {
+    border: 1px solid #85c1e9;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+legend {
+    color: #154360;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    color: #12345a;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #aab7b8;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    background-color: #154360;
+    color: #ffffff;
+    padding: 10px 18px;
+    margin: 8px 5px 0 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Pie de página */
+.pie {
+    background-color: #12345a;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.pie a {
+    color: #d6eaf8;
+    text-decoration: none;
+}
